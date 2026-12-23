@@ -26,19 +26,19 @@ $ = n
 
 & = q
 
-* = r
+asterisk = r
 
 ( = s
 
 ) = t
 
-- = u
+dash = u
 
-_ = v
+underscore = v
 
 = is w
 
-+ is x
+plus is x
 
 [ = y
 
@@ -47,3 +47,5 @@ _ = v
 . = blank
 
 , = space
+
+(The symbols I typed maunually would usually make a bullet point in a markdown file)
